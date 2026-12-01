@@ -1,0 +1,12 @@
+bios设置：
+
+在Advanced中，依次按住Shift（右） + Ctrl (右) + Alt (左) + F2
+调出高级隐藏选项。
+
+CFG Lock：Disable
+CSM：Disable
+Fast Boot：Disable
+Intel Speed Shift(aka. HWP)：Enable
+Secure Boot：Disable
+Enable Hiberation：Disable
+DVMT Pre-Allocated：64M

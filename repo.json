@@ -1,0 +1,65 @@
+{
+  "repo": "MSI-GL-GF-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "MSI GL GF",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for MSI GL GF (6 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "msi",
+    "gl",
+    "gf"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/MSI/GL & GF/GF63 8RC MS-16R1",
+      "slug": "msi-gf63-8rc-ms-16r1-efi",
+      "title_en": "MSI GF63 8RC MS-16R1",
+      "folder": "MSI-GF63-8RC-MS-16R1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/MSI/GL & GF/GF65 thin 9sd GF65-Thin-10SDR (MS-16W1)",
+      "slug": "msi-gf65-thin-9sd-10sdr-ms-16w1-efi",
+      "title_en": "MSI GF65 thin 9sd GF65-Thin-10SDR MS-16W1",
+      "folder": "MSI-GF65-thin-9sd-GF65-Thin-10SDR-MS-16W1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/MSI/GL & GF/GF75 Thin 10UEK MS-17F5",
+      "slug": "msi-gf75-thin-10uek-ms-17f5-efi",
+      "title_en": "MSI GF75 Thin 10UEK MS-17F5",
+      "folder": "MSI-GF75-Thin-10UEK-MS-17F5",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/MSI/GL & GF/GL62M 7REX MS-16J9",
+      "slug": "msi-gl62m-7rex-ms-16j9-efi",
+      "title_en": "MSI GL62M 7REX MS-16J9",
+      "folder": "MSI-GL62M-7REX-MS-16J9",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/MSI/GL & GF/GL72 7RDX GL72M 7REX GP72 GP72M GV72 PE72 (MS-1799)",
+      "slug": "msi-gl72-7rdx-gl72m-7rex-gp72-gp72m-gv72-pe72-ms-1799-efi",
+      "title_en": "MSI GL72 7RDX GL72M 7REX GP72 GP72M GV72 PE72 MS-1799",
+      "folder": "MSI-GL72-7RDX-GL72M-7REX-GP72-GP72M-GV72-PE72-MS-1799",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/MSI/GL & GF/GL73-8SE MS-17C7",
+      "slug": "msi-gl73-8se-ms-17c7-efi",
+      "title_en": "MSI GL73-8SE MS-17C7",
+      "folder": "MSI-GL73-8SE-MS-17C7",
+      "version": "1.0.8"
+    }
+  ]
+}
