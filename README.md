@@ -17,12 +17,12 @@
 
 ## Supported Models
 
-- **MSI GF63 8RC MS-16R1** — [EFI Download](https://github.com/ocboot/MSI-GL-GF-Hackintosh-EFI/releases/download/latest/MSI-GF63-8RC-MS-16R1-EFI.7z) · [Details](https://ocboot.com/msi-gf63-8rc-ms-16r1-efi/)
-- **MSI GF65 thin 9sd GF65-Thin-10SDR MS-16W1** — [EFI Download](https://github.com/ocboot/MSI-GL-GF-Hackintosh-EFI/releases/download/latest/MSI-GF65-thin-9sd-GF65-Thin-10SDR-MS-16W1-EFI.7z) · [Details](https://ocboot.com/msi-gf65-thin-9sd-10sdr-ms-16w1-efi/)
-- **MSI GF75 Thin 10UEK MS-17F5** — [EFI Download](https://github.com/ocboot/MSI-GL-GF-Hackintosh-EFI/releases/download/latest/MSI-GF75-Thin-10UEK-MS-17F5-EFI.7z) · [Details](https://ocboot.com/msi-gf75-thin-10uek-ms-17f5-efi/)
-- **MSI GL62M 7REX MS-16J9** — [EFI Download](https://github.com/ocboot/MSI-GL-GF-Hackintosh-EFI/releases/download/latest/MSI-GL62M-7REX-MS-16J9-EFI.7z) · [Details](https://ocboot.com/msi-gl62m-7rex-ms-16j9-efi/)
-- **MSI GL72 7RDX GL72M 7REX GP72 GP72M GV72 PE72 MS-1799** — [EFI Download](https://github.com/ocboot/MSI-GL-GF-Hackintosh-EFI/releases/download/latest/MSI-GL72-7RDX-GL72M-7REX-GP72-GP72M-GV72-PE72-MS-1799-EFI.7z) · [Details](https://ocboot.com/msi-gl72-7rdx-gl72m-7rex-gp72-gp72m-gv72-pe72-ms-1799-efi/)
-- **MSI GL73-8SE MS-17C7** — [EFI Download](https://github.com/ocboot/MSI-GL-GF-Hackintosh-EFI/releases/download/latest/MSI-GL73-8SE-MS-17C7-EFI.7z) · [Details](https://ocboot.com/msi-gl73-8se-ms-17c7-efi/)
+- **MSI GF63 8RC MS-16R1** — [EFI Download](https://github.com/ocboot/MSI-GL-GF-Hackintosh-EFI/releases/download/latest/MSI-GF63-8RC-MS-16R1-EFI.7z) · [Details](https://ocboot.com/msi-gf63-8rc-ms-16r1-hackintosh-efi/)
+- **MSI GF65 thin 9sd GF65-Thin-10SDR MS-16W1** — [EFI Download](https://github.com/ocboot/MSI-GL-GF-Hackintosh-EFI/releases/download/latest/MSI-GF65-thin-9sd-GF65-Thin-10SDR-MS-16W1-EFI.7z) · [Details](https://ocboot.com/msi-gf65-thin-9sd-10sdr-ms-16w1-hackintosh-efi/)
+- **MSI GF75 Thin 10UEK MS-17F5** — [EFI Download](https://github.com/ocboot/MSI-GL-GF-Hackintosh-EFI/releases/download/latest/MSI-GF75-Thin-10UEK-MS-17F5-EFI.7z) · [Details](https://ocboot.com/msi-gf75-thin-10uek-ms-17f5-hackintosh-efi/)
+- **MSI GL62M 7REX MS-16J9** — [EFI Download](https://github.com/ocboot/MSI-GL-GF-Hackintosh-EFI/releases/download/latest/MSI-GL62M-7REX-MS-16J9-EFI.7z) · [Details](https://ocboot.com/msi-gl62m-7rex-ms-16j9-hackintosh-efi/)
+- **MSI GL72 7RDX GL72M 7REX GP72 GP72M GV72 PE72 MS-1799** — [EFI Download](https://github.com/ocboot/MSI-GL-GF-Hackintosh-EFI/releases/download/latest/MSI-GL72-7RDX-GL72M-7REX-GP72-GP72M-GV72-PE72-MS-1799-EFI.7z) · [Details](https://ocboot.com/msi-gl72-7rdx-gl72m-7rex-gp72-gp72m-gv72-pe72-ms-1799-hackintosh-efi/)
+- **MSI GL73-8SE MS-17C7** — [EFI Download](https://github.com/ocboot/MSI-GL-GF-Hackintosh-EFI/releases/download/latest/MSI-GL73-8SE-MS-17C7-EFI.7z) · [Details](https://ocboot.com/msi-gl73-8se-ms-17c7-hackintosh-efi/)
 
 ## Installation Guide
 
